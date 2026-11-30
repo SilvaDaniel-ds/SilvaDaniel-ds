@@ -26,13 +26,25 @@ I'm currently pursuing a Bachelor's degree in Software Engineering at UNINTER, w
 
 **Currently Learning:** Software Engineering, Automation, Databases, and Software Testing
 
-## 📂 Featured Project
+## ## 📁 Featured Project
+
+### [LLM Quality Lab](https://github.com/SilvaDaniel-ds/llm-quality-lab)
+
+A Python and Streamlit app I built to work with real LLM evaluation data.
+
+The app lets users compare two AI responses, choose the better one, and check their decisions against preference labels from public datasets.
+
+It supports English and Portuguese datasets, human reviews, basic results analysis, and CSV export.
+
+**Tech:** Python, Streamlit, Hugging Face
+
+🔗 **[Try the Live App](https://llm-quality-lab-daniel.streamlit.app)** | **[View the Code](https://github.com/SilvaDaniel-ds/llm-quality-lab)**
+
+---
 
 ### [Personal Web Portfolio](https://github.com/SilvaDaniel-ds/portfolio-daniel-cordeiro)
 
-An academic web development project created using HTML, CSS, and JavaScript as part of my Software Engineering studies.
-
-I'm also building independent Python projects focused on AI evaluation, data quality, and practical software development.
+A web development project created with HTML, CSS, and JavaScript as part of my Software Engineering studies.
 
 ## 🎓 Education
 
